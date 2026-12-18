@@ -304,7 +304,7 @@ border-radius:999px;padding:11px 22px;opacity:0;pointer-events:none;transition:.
 </div>
 <div class="panel">
 <h3>ジャンルの星型チャート</h3>
-<p class="desc">バトル・アクション・恋愛・日常・コメディ・SF・ファンタジー・ミステリー・ホラー・H系の10軸。</p>
+<p class="desc">バトル・アクション・恋愛・日常・コメディ・SF・ファンタジー・ミステリー・ホラー・ハーレム系の10軸。</p>
 <div class="radar-box" id="radarGenre"></div>
 </div>
 </div>
@@ -335,6 +335,18 @@ border-radius:999px;padding:11px 22px;opacity:0;pointer-events:none;transition:.
 </div>
 </section>
 
+<section id="about" class="panel" style="margin-top:48px">
+<h2 style="font-size:20px;font-weight:900">このサイトについて</h2>
+<p class="desc" style="font-size:14px;line-height:1.8">「漫画読書チェック」は、人気漫画の表紙を見ながら「全部読んだ」「途中まで読んだ」「少し読んだ」「読んだことない」「知らなかった」の5択で答えていく、漫画の読書記録・おすすめサイトです。まずは10問から答えられ、回答が増えるほど、少年・少女・青年・女性の対象別とジャンル別の星型チャートで自分の読書傾向が見えてきます。結果画面では、まだ読んでいない似た作品や、完結済みで似ている作品をおすすめとして表示します。掲載作品は毎日チェックして新作漫画を追加しており、回答はこのブラウザに自動保存されるので、次に開いたときも続きから答えられます。</p>
+<h3 style="margin-top:22px">運営者情報</h3>
+<p class="desc" style="font-size:14px;line-height:1.8">運営者：rweb324<br>お問い合わせ：<a href="https://twitter.com/rweb0324" target="_blank" rel="noopener">X（@rweb0324）</a>／<a href="https://lit.link/rweb0324" target="_blank" rel="noopener">lit.link</a> からご連絡ください。掲載内容の修正・削除のご依頼もこちらで受け付けます。</p>
+<h3 style="margin-top:22px">広告について</h3>
+<p class="desc" style="font-size:14px;line-height:1.8">当サイトでは、作品紹介のためにアフィリエイト広告を利用する場合があります。広告であるリンクには「PR」と表示します。おすすめ作品の選定と表示順は、あなたの回答内容にもとづくもので、広告の有無によって変えることはありません。</p>
+<h3 style="margin-top:22px">プライバシーポリシー</h3>
+<p class="desc" style="font-size:14px;line-height:1.8">当サイトは、氏名・住所・メールアドレスなどの個人情報を収集しません。チェックの回答はあなたのブラウザ内にのみ保存され、サーバーへ送信されることはありません。外部サイトへのリンク先での個人情報の取り扱いについては、各リンク先サイトのプライバシーポリシーをご確認ください。</p>
+<h3 style="margin-top:22px">著作権について</h3>
+<p class="desc" style="font-size:14px;line-height:1.8">掲載している作品タイトル・表紙画像などの権利は、各作品の著作者・出版社をはじめとする権利者に帰属します。当サイトは作品の紹介を目的としており、権利者様から修正・削除のご連絡をいただいた場合は、速やかに対応いたします。</p>
+</section>
 <footer>
 <p>作品データ（タイトル・表紙・巻数・連載開始日・ジャンル）は Kitsu（kitsu.io）の公開データをもとにしています。最初の1000作品は人気順＋分類補充で選び、その後は新作漫画を毎日自動でチェックして追加しています。</p>
 <p id="updateNote">直近30日以内に追加された作品には「NEW」と表示します。</p>
@@ -368,7 +380,7 @@ var GENRE_CATS = [
 ["ファンタジー",["ファンタジー","魔法","異世界","魔法少女"]],
 ["ミステリー",["ミステリー","探偵","推理"]],
 ["ホラー",["ホラー","ゴア"]],
-["H系",["エッチ","H系","ハーレム"]]
+["ハーレム系",["エッチ","H系","ハーレム"]]
 ];
 var ALL_CATS = DEMO.concat(GENRE_CATS.map(function(c){return c[0];}));
 
